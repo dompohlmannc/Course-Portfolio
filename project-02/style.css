@@ -198,6 +198,11 @@ footer{
     color: #666;
 }
 
+image {
+    max-width: 100%;
+    height: auto;
+}
+
 nav ul {
     display: none;
     flex-direction: column;
